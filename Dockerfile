@@ -1,4 +1,4 @@
-ARG P2POOL_VERSION=v4.18.1
+ARG P2POOL_VERSION=v4.19
 # Primary fingerprint of the key that signs upstream's sha256sums.txt.asc. The key is
 # vendored at assets/release-keys/<fingerprint>.asc; UPDATING.md says how to change either.
 ARG P2POOL_SIGNER_FPR=1FCAAB4D3DC3310D16CBD508C47F82B54DA87ADF
